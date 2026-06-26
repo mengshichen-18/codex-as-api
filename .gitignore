@@ -1,0 +1,6 @@
+.codex-docs-cache/
+.codex_qa_runtime/
+outputs/
+__pycache__/
+*.py[cod]
+.DS_Store

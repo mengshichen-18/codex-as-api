@@ -1,0 +1,5 @@
+{"id":"qa_001","context":"Paris is the capital and largest city of France. It is located on the Seine River.","question":"What is the capital of France?","gold_answer":"Paris"}
+{"id":"qa_002","context":"The Pacific Ocean is the largest and deepest ocean on Earth. It covers more area than all landmasses combined.","question":"Which ocean is the largest on Earth?","gold_answer":"The Pacific Ocean"}
+{"id":"qa_003","context":"Marie Curie was a physicist and chemist. She conducted pioneering research on radioactivity and won two Nobel Prizes.","question":"What field did Marie Curie conduct pioneering research on?","gold_answer":"Radioactivity"}
+{"id":"qa_004","context":"The Great Wall of China is a series of fortifications built across historical northern borders of China.","question":"Where is the Great Wall located?","gold_answer":"China"}
+{"id":"qa_005","context":"Water freezes at 0 degrees Celsius under standard atmospheric pressure and boils at 100 degrees Celsius.","question":"At what temperature does water freeze under standard atmospheric pressure?","gold_answer":"0 degrees Celsius"}
